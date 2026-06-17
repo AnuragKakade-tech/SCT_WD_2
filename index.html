@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="logo">STOPWATCH</div>
+    <div class="app-wrapper">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <span class="stat-label">Total Laps</span>
+                <span id="stat-total-laps" class="stat-value">0</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Fastest Lap</span>
+                <span id="stat-fastest" class="stat-value">--:--.--</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-label">Current Session</span>
+                <span id="stat-status" class="stat-value-status">IDLE</span>
+            </div>
+        </div>
+
+        <div class="stopwatch-workspace">
+            
+            <div class="control-panel">
+                <div class="display" id="display">00:00:00.<span class="ms">00</span></div>
+                
+                <div class="controls">
+                    <button id="startPauseBtn" class="btn start">Start</button>
+                    <button id="lapBtn" class="btn lap" disabled>Lap</button>
+                    <button id="resetBtn" class="btn reset">Reset</button>
+                </div>
+            </div>
+
+            <div class="laps-panel">
+                <div class="laps-header">
+                    <h3>Lap History Log</h3>
+                    <button id="clearLapsBtn" class="clear-link" style="display:none;">Clear Logs</button>
+                </div>
+                <ul id="lapsList" class="laps-list">
+                    </ul>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
